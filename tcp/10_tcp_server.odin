@@ -46,7 +46,6 @@ main :: proc() {
                           - __SOCKADDR_COMMON_SIZE
                           - sizeof (in_port_t)
                           - sizeof (struct in_addr)];
-  
   }
   */
   
